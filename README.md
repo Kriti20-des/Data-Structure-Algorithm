@@ -222,6 +222,7 @@ LeetCode DSA prepration
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1048-longest-string-chain](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1048-longest-string-chain) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1329-sort-the-matrix-diagonally) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2007-find-original-array-from-doubled-array) |
 ## Stack
 |  |
@@ -348,6 +349,7 @@ LeetCode DSA prepration
 | [0680-valid-palindrome-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0680-valid-palindrome-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0976-largest-perimeter-triangle) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1903-largest-odd-number-in-string) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2007-find-original-array-from-doubled-array) |
 ## Prefix Sum
@@ -460,6 +462,7 @@ LeetCode DSA prepration
 | [1021-remove-outermost-parentheses](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 | [1048-longest-string-chain](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1048-longest-string-chain) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1903-largest-odd-number-in-string) |
 ## Manacher
