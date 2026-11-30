@@ -1,39 +1,32 @@
 class Solution {
-    ArrayList<String> result = new ArrayList<>();
+
+    List<String> result = new ArrayList<>();
 
     public List<String> generateParenthesis(int n) {
-        String curr = "";
-        solve(curr, n);
+        StringBuilder curr = new StringBuilder();
+
+        solve(curr, n, 0, 0);
+
         return result;
     }
 
-    public boolean isValid(String str) {
-        int count = 0;
+    public void solve(StringBuilder curr, int n, int open, int close) {
 
-        for (char ch : str.toCharArray()) {
-            if (ch == '(') {
-                count++;
-            } else {
-                count--;
-            }
-
-            if (count < 0) {
-                return false;
-            }
-        }
-
-        return count == 0;
-    }
-
-    public void solve(String curr, int n) {
         if (curr.length() == 2 * n) {
-            if (isValid(curr)) {
-                result.add(curr);
-            }
+            result.add(curr.toString());
             return;
         }
 
-        solve(curr + '(', n);
-        solve(curr + ')', n);
+        if (open < n) {
+            curr.append('(');
+            solve(curr, n, open + 1, close);
+            curr.deleteCharAt(curr.length() - 1);
+        }
+
+        if (close < open) {
+            curr.append(')');
+            solve(curr, n, open, close + 1);
+            curr.deleteCharAt(curr.length() - 1);
+        }
     }
 }
