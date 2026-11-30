@@ -36,6 +36,7 @@ LeetCode DSA prepration
 | [0206-reverse-linked-list](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0206-reverse-linked-list) |
 | [0326-power-of-three](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1922-count-good-numbers) |
 ## Hash Table
 |  |
 | ------- |
@@ -321,6 +322,7 @@ LeetCode DSA prepration
 | [0976-largest-perimeter-triangle](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0976-largest-perimeter-triangle) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1903-largest-odd-number-in-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1922-count-good-numbers) |
 | [2965-find-missing-and-repeated-values](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
