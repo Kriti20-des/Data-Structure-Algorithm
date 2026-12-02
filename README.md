@@ -320,6 +320,7 @@ LeetCode DSA prepration
 | [0367-valid-perfect-square](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0976-largest-perimeter-triangle) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1903-largest-odd-number-in-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1922-count-good-numbers) |
@@ -487,6 +488,7 @@ LeetCode DSA prepration
 | [0796-rotate-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 | [1048-longest-string-chain](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1048-longest-string-chain) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -686,4 +688,12 @@ LeetCode DSA prepration
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0451-sort-characters-by-frequency) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
