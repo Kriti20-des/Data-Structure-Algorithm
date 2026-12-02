@@ -1,25 +1,20 @@
 class Solution {
     public String gcdOfStrings(String str1, String str2) {
-        
-        int min = Math.min(str1.length() , str2.length());
-        for(int i = min ; i>= 1 ; i--){
-            String candidate = str1.substring(0,i);
 
-            if(isDivisible(str1 , candidate) && isDivisible(str2, candidate)){
-                return candidate ;
-            }
-        }
+       if(!(str1 + str2).equals(str2 + str1)){
         return "";
+       } 
+       int gcd = findGCD(str1.length(), str2.length());
+
+       return str1.substring(0 , gcd);
     }
 
-    private boolean isDivisible(String str , String candidate){
-        if(str.length() % candidate.length() != 0){
-            return false ;
+    public int findGCD(int a , int b){
+        while(b!=0){
+            int rem = a % b;
+            a = b ;
+            b = rem;
         }
-        StringBuilder sb = new StringBuilder();
-        while(sb.length() < str.length()){
-            sb.append(candidate);
-        }
-        return sb.toString().equals(str);
+        return a ;
     }
 }
