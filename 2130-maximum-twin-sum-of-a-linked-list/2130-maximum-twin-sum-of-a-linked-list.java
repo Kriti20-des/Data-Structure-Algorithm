@@ -11,22 +11,34 @@
 class Solution {
     public int pairSum(ListNode head) {
         
-        ArrayList<Integer> arr = new ArrayList<>();
-        ListNode curr = head;
-        while(curr != null){
-            arr.add(curr.val);
-            curr = curr.next;
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast != null && fast.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        int i =0 ;
-        int j=arr.size() - 1;
+        ListNode second = reverse(slow);
+        ListNode first = head;
+        int maxSum = 0;
 
-        int maxSum =0;
-        while(i<j){
-            int sum = arr.get(i) + arr.get(j);
-            maxSum = Math.max(maxSum , sum);
-            i++;
-            j--;
+        while(second != null){
+            int sum = first.val + second.val ;
+            maxSum = Math.max(maxSum, sum);
+            first = first.next;
+            second = second.next;
         }
         return maxSum;
+    }
+
+    public ListNode reverse(ListNode head){
+        ListNode prev = null ;
+        ListNode curr = head ;
+        while(curr != null){
+            ListNode nextNode = curr.next;
+            curr.next = prev ;
+            prev = curr;
+            curr = nextNode;
+        }
+        return prev;
     }
 }
