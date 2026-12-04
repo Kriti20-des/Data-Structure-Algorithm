@@ -50,6 +50,7 @@ LeetCode DSA prepration
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
@@ -138,6 +139,7 @@ LeetCode DSA prepration
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0119-pascals-triangle-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0162-find-peak-element) |
@@ -349,6 +351,7 @@ LeetCode DSA prepration
 | [0119-pascals-triangle-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0213-house-robber-ii) |
@@ -490,6 +493,7 @@ LeetCode DSA prepration
 | [0071-simplify-path](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0290-word-pattern) |
@@ -612,6 +616,7 @@ LeetCode DSA prepration
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
 ## Combinatorics
 |  |
@@ -710,4 +715,12 @@ LeetCode DSA prepration
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1071-greatest-common-divisor-of-strings) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
