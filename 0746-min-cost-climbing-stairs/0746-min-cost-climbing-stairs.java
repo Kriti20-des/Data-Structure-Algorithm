@@ -1,29 +1,22 @@
 class Solution {
-    int[] dp;
-
     public int minCostClimbingStairs(int[] cost) {
-        dp = new int[cost.length];
 
-        java.util.Arrays.fill(dp, -1);
+        int n = cost.length;
 
-        return Math.min(solve(cost, 0), solve(cost, 1));
-    }
+        int prev2 = 0;
+        int prev1 = 0;
 
-    private int solve(int[] cost, int index) {
+        for (int i = 2; i <= n; i++) {
 
-        if (index >= cost.length) {
-            return 0;
+            int curr = Math.min(
+                prev2 + cost[i - 2],
+                prev1 + cost[i - 1]
+            );
+
+            prev2 = prev1;
+            prev1 = curr;
         }
 
-        if (dp[index] != -1) {
-            return dp[index];
-        }
-
-        int oneStep = solve(cost, index + 1);
-        int twoStep = solve(cost, index + 2);
-
-        dp[index] = cost[index] + Math.min(oneStep, twoStep);
-
-        return dp[index];
+        return prev1;
     }
 }
