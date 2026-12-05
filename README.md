@@ -167,6 +167,7 @@ LeetCode DSA prepration
 | [0739-daily-temperatures](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0739-daily-temperatures) |
 | [0741-cherry-pickup](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0741-cherry-pickup) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0746-min-cost-climbing-stairs](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0835-image-overlap) |
 | [0875-koko-eating-bananas](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0904-fruit-into-baskets) |
@@ -361,6 +362,7 @@ LeetCode DSA prepration
 | [0509-fibonacci-number](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0646-maximum-length-of-pair-chain) |
 | [0741-cherry-pickup](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0741-cherry-pickup) |
+| [0746-min-cost-climbing-stairs](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0907-sum-of-subarray-minimums) |
 | [1048-longest-string-chain](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1048-longest-string-chain) |
 | [1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons) |
