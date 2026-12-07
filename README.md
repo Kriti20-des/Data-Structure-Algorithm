@@ -367,6 +367,7 @@ LeetCode DSA prepration
 | [1048-longest-string-chain](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1048-longest-string-chain) |
 | [1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons) |
 | [1463-cherry-pickup-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1463-cherry-pickup-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3693-climbing-stairs-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/3693-climbing-stairs-ii) |
 ## Greedy
 |  |
@@ -381,6 +382,7 @@ LeetCode DSA prepration
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1903-largest-odd-number-in-string) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2007-find-original-array-from-doubled-array) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -514,6 +516,7 @@ LeetCode DSA prepration
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Manacher
 |  |
