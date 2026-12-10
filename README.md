@@ -472,6 +472,7 @@ LeetCode DSA prepration
 | [0077-combinations](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0216-combination-sum-iii) |
 ## Bit Manipulation
@@ -498,6 +499,7 @@ LeetCode DSA prepration
 | [0058-length-of-last-word](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0071-simplify-path) |
+| [0093-restore-ip-addresses](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0093-restore-ip-addresses) |
 | [0125-valid-palindrome](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
