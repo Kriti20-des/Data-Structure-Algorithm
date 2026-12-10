@@ -1,27 +1,22 @@
 class Solution {
     public List<String> letterCombinations(String digits) {
-        ArrayList<String> ans = new ArrayList<>();
-
+        
+        List<String> result = new ArrayList<>();
         if(digits.length() == 0){
-            return ans ;
+            return result;
         }
         String[] map = { " " , " ","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
-
-        backtrack(digits , 0 , new StringBuilder() , ans ,map);
-        return ans ;
+        backtrack(0,digits , "" , map , result);
+        return result;
     }
-
-    private void backtrack(String digits , int index , StringBuilder current , List<String> ans , String[] map){
-        
+    private void backtrack(int index , String digits , String current, String[] map , List<String> result){
         if(index == digits.length()){
-            ans.add(current.toString());
+            result.add(current);
             return;
         }
         String letters = map[digits.charAt(index) - '0'];
         for(int i =0 ; i<letters.length() ; i++){
-            current.append(letters.charAt(i));
-            backtrack(digits , index+1 , current, ans ,map);
-            current.deleteCharAt(current.length() -1);
+            backtrack(index+1 , digits , current + letters.charAt(i) , map , result);
         }
     }
 }
