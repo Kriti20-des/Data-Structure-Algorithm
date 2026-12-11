@@ -546,6 +546,7 @@ LeetCode DSA prepration
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -565,6 +566,7 @@ LeetCode DSA prepration
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0547-number-of-provinces) |
+| [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -588,6 +590,7 @@ LeetCode DSA prepration
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -687,6 +690,7 @@ LeetCode DSA prepration
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
@@ -740,4 +744,8 @@ LeetCode DSA prepration
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0098-validate-binary-search-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
