@@ -475,6 +475,7 @@ LeetCode DSA prepration
 | [0093-restore-ip-addresses](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0216-combination-sum-iii) |
+| [0257-binary-tree-paths](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0257-binary-tree-paths) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -505,6 +506,7 @@ LeetCode DSA prepration
 | [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0316-remove-duplicate-letters) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0387-first-unique-character-in-a-string) |
@@ -547,6 +549,7 @@ LeetCode DSA prepration
 | [0222-count-complete-tree-nodes](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0662-maximum-width-of-binary-tree) |
@@ -568,6 +571,7 @@ LeetCode DSA prepration
 | [0145-binary-tree-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
@@ -595,6 +599,7 @@ LeetCode DSA prepration
 | [0222-count-complete-tree-nodes](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0662-maximum-width-of-binary-tree) |
