@@ -546,6 +546,7 @@ LeetCode DSA prepration
 | [0124-binary-tree-maximum-path-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -570,6 +571,7 @@ LeetCode DSA prepration
 | [0124-binary-tree-maximum-path-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0257-binary-tree-paths) |
@@ -598,6 +600,7 @@ LeetCode DSA prepration
 | [0124-binary-tree-maximum-path-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -618,6 +621,7 @@ LeetCode DSA prepration
 | [0104-maximum-depth-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0112-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0547-number-of-provinces) |
