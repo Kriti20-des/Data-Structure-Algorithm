@@ -13,32 +13,34 @@
  *     }
  * }
  */
+
 class Solution {
+    public boolean isBalanced(TreeNode root) {
+        return checkHeight(root) != -1;
+    }
 
-    int height(TreeNode root){
+    public int checkHeight(TreeNode root) {
 
-        if(root == null){
+        if (root == null) {
             return 0;
         }
 
-        int leftHeight = height(root.left);
-        int rightHeight = height(root.right);
+        int left = checkHeight(root.left);
 
-        return Math.max(leftHeight , rightHeight) + 1;
-    }
-
-    public boolean isBalanced(TreeNode root) {
-
-        if(root == null){
-            return true;
+        if (left == -1) {
+            return -1;
         }
-        int leftHeight = height(root.left);
-        int rightHeight = height(root.right);
 
-        if(Math.abs(leftHeight - rightHeight)>1){
-            return false;
+        int right = checkHeight(root.right);
+
+        if (right == -1) {
+            return -1;
         }
-        return isBalanced(root.left) && isBalanced(root.right);
+
+        if (Math.abs(left - right) > 1) {
+            return -1;
+        }
         
+        return 1 + Math.max(left, right);
     }
 }
