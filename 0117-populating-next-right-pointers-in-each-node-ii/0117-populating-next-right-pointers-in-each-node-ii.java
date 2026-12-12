@@ -24,38 +24,27 @@ class Node {
 class Solution {
     public Node connect(Node root) {
 
-        if (root == null) {
-            return null;
-        }
+        Node currentLevel = root;
 
-        Queue<Node> queue = new LinkedList<>();
-        queue.offer(root);
+        while (currentLevel != null) {
 
-        while (!queue.isEmpty()) {
+            Node dummy = new Node(0);
+            Node tail = dummy;
 
-            int size = queue.size();
+            while (currentLevel != null) {
 
-            Node previous = null;
-
-            for (int i = 0; i < size; i++) {
-
-                Node current = queue.poll();
-
-                if (previous != null) {
-                    previous.next = current;
+                if (currentLevel.left != null) {
+                    tail.next = currentLevel.left;
+                    tail = tail.next;
                 }
 
-                previous = current;
-
-                if (current.left != null) {
-                    queue.offer(current.left);
+                if (currentLevel.right != null) {
+                    tail.next = currentLevel.right;
+                    tail = tail.next;
                 }
-
-                if (current.right != null) {
-                    queue.offer(current.right);
-                }
+                currentLevel = currentLevel.next;
             }
-            previous.next = null;
+            currentLevel = dummy.next;
         }
         return root;
     }
