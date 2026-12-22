@@ -148,6 +148,7 @@ LeetCode DSA prepration
 | [0162-find-peak-element](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0213-house-robber-ii) |
@@ -406,6 +407,7 @@ LeetCode DSA prepration
 | [0063-unique-paths-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0200-number-of-islands) |
 | [0741-cherry-pickup](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0741-cherry-pickup) |
 | [0835-image-overlap](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0835-image-overlap) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/1329-sort-the-matrix-diagonally) |
@@ -596,6 +598,7 @@ LeetCode DSA prepration
 | [0144-binary-tree-preorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -665,6 +668,7 @@ LeetCode DSA prepration
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0515-find-largest-value-in-each-tree-row) |
@@ -752,6 +756,7 @@ LeetCode DSA prepration
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0547-number-of-provinces) |
 ## String Matching
 |  |
