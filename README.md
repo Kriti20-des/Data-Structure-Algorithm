@@ -307,6 +307,7 @@ LeetCode DSA prepration
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0367-valid-perfect-square) |
 | [0410-split-array-largest-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0410-split-array-largest-sum) |
@@ -830,4 +831,8 @@ LeetCode DSA prepration
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0173-binary-search-tree-iterator) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
