@@ -143,6 +143,7 @@ LeetCode DSA prepration
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0119-pascals-triangle-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0119-pascals-triangle-ii) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0152-maximum-product-subarray) |
@@ -360,6 +361,7 @@ LeetCode DSA prepration
 | [0070-climbing-stairs](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0085-maximal-rectangle) |
 | [0119-pascals-triangle-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0119-pascals-triangle-ii) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0139-word-break) |
@@ -383,6 +385,7 @@ LeetCode DSA prepration
 ## Greedy
 |  |
 | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0316-remove-duplicate-letters](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0316-remove-duplicate-letters) |
 | [0410-split-array-largest-sum](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0410-split-array-largest-sum) |
 | [0561-array-partition](https://github.com/Kriti20-des/Data-Structure-Algorithm/tree/master/0561-array-partition) |
